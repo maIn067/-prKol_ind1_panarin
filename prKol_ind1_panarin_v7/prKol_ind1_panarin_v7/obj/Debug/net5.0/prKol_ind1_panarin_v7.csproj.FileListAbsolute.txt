@@ -1,0 +1,32 @@
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.exe
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.deps.json
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.runtimeconfig.json
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.runtimeconfig.dev.json
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.dll
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\ref\prKol_ind1_panarin_v7.dll
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.pdb
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.csproj.AssemblyReference.cache
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.AssemblyInfoInputs.cache
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.AssemblyInfo.cs
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.csproj.CoreCompileInputs.cache
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.dll
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\ref\prKol_ind1_panarin_v7.dll
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.pdb
+C:\Users\305-12\Desktop\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.genruntimeconfig.cache
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.exe
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.deps.json
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.runtimeconfig.json
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.runtimeconfig.dev.json
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.dll
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\bin\Debug\net5.0\prKol_ind1_panarin_v7.pdb
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.csproj.AssemblyReference.cache
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.GeneratedMSBuildEditorConfig.editorconfig
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.AssemblyInfoInputs.cache
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.AssemblyInfo.cs
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.csproj.CoreCompileInputs.cache
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.dll
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\refint\prKol_ind1_panarin_v7.dll
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.pdb
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\prKol_ind1_panarin_v7.genruntimeconfig.cache
+D:\инд. коллекции в C#\prKol_ind1_panarin_v7\prKol_ind1_panarin_v7\obj\Debug\net5.0\ref\prKol_ind1_panarin_v7.dll
